@@ -1,0 +1,7 @@
+media-generation-*
+candidate*.jpg
+thumb*.jpg
+entry.jpg
+transcripts.tar.gz
+output/
+__pycache__/
